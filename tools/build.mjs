@@ -29,7 +29,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
 
 const BASE_URL =
-  'https://raw.githubusercontent.com/Yunex-data/Yandex-Music-UnCensored-Data/refs/heads/main/';
+  'https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/';
 const PROJECT = 'Yandex-Music-UnCensored-Data';
 const VERSION = '0.1.0'; // поднимать вручную при каждом релизе базы
 const MAX_TRACKS = 30000;

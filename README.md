@@ -6,7 +6,7 @@
 |---|---|---|
 | `legacy` | [Hazzz895/FckCensorData](https://github.com/Hazzz895/FckCensorData) | `list.json` — карта `id → url`, `README.md` — названия |
 | `v2` | [fcensor-data/FkCensorData](https://github.com/fcensor-data/FkCensorData) | `list_v2.json` — карта замен с шаблонами URL, `README.md`, обложки и тексты |
-| `own` (этот репозиторий) | `Yunex-data/Yandex-Music-UnCensored-Data` | `index.json` + `catalog.json` + `tracks/` — свои дополнения |
+| `own` (этот репозиторий) | `Yunex-data/Yunex_data03` | `index.json` + `catalog.json` + `tracks/` — свои дополнения |
 
 > ⚠️ Не путайте с [Yunex-data/FkCensorData_02](https://github.com/Yunex-data/FkCensorData_02): там лежат аудиофайлы **для шаблонов v2** из `fcensor-data/FkCensorData` (файл назван целевым ID хранилища). В этот репозиторий файлы кладутся для **своей схемы Yunex** (имя файла — исходный ID трека в Яндекс Музыке, см. ниже).
 
@@ -15,7 +15,7 @@
 Аудио добавляемого трека кладётся в **`tracks/<ID>`**, где `<ID>` — числовой ID трека в Яндекс Музыке (например `tracks/123456789`), без расширения; допустимо и с расширением — `tracks/<ID>.mp3`. Приложение обращается к файлу по raw-URL вида:
 
 ```
-https://raw.githubusercontent.com/Yunex-data/Yandex-Music-UnCensored-Data/refs/heads/main/tracks/<ID>
+https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/tracks/<ID>
 ```
 
 Для треков, которых **нет в Яндекс Музыке**, зарезервирован диапазон synthetic ID: `6000000` + ещё 8 цифр (всего 15 цифр, например `600000012345678`). Файл называется так же: `tracks/600000012345678`.
