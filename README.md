@@ -1,4 +1,4 @@
-# Yandex-Music-UnCensored-Data (база дополнений Yunex)
+# Yunex_data03 (база дополнений Yunex)
 
 Своя база треков для приложения [Yunex](https://github.com/mlotov/yunex): **дополняет** существующие базы, а не заменяет их.
 
