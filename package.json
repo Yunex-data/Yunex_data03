@@ -1,0 +1,15 @@
+{
+  "name": "yandex-music-uncensored-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "База дополнений Yunex: index.json + catalog.json + tracks/ (источник OWN в приложении Yunex)",
+  "type": "module",
+  "scripts": {
+    "import": "node tools/import.mjs",
+    "build": "node tools/build.mjs",
+    "validate": "node tools/build.mjs --check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
