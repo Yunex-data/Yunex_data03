@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "version": "0.1.0",
   "counts": {
-    "unique": 2874,
+    "unique": 2875,
     "overlap": 287,
     "local_synthetic": 319,
-    "yandex_candidates": 2555,
-    "unverified": 2874
+    "yandex_candidates": 2556,
+    "unverified": 2875
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "key": "v2",
       "repository": "https://github.com/fcensor-data/FkCensorData",
-      "count": 1645
+      "count": 1646
     }
   ],
   "tracks": [
@@ -1858,6 +1858,14 @@
     },
     {
       "id": "37231311",
+      "kind": "yandex_candidate",
+      "status": "pending_review",
+      "sources": [
+        "v2"
+      ]
+    },
+    {
+      "id": "37684830",
       "kind": "yandex_candidate",
       "status": "pending_review",
       "sources": [
