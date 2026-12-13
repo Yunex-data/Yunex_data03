@@ -2,6 +2,8 @@
 
 Своя база треков для приложения [Yunex](https://github.com/mlotov/yunex): **дополняет** существующие базы, а не заменяет их.
 
+Если вы правообладатель трека и хотите чтобы его удалили из базы, [пишите сюда](https://yunex-data.github.io/)
+
 | Источник в приложении | Репозиторий | Что там лежит |
 |---|---|---|
 | `legacy` | [Hazzz895/FckCensorData](https://github.com/Hazzz895/FckCensorData) | `list.json` — карта `id → url`, `README.md` — названия |
