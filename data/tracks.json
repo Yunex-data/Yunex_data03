@@ -1,9 +1,71 @@
 {
   "tracks": [
     {
+      "id": "37684830",
+      "status": "verified",
+      "sources": [
+        "v2"
+      ],
+      "title": "Не рассказывай отцу",
+      "artists": "H1GH",
+      "durationMs": 180000,
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-13"
+      }
+    },
+    {
+      "id": "48591481",
+      "status": "verified",
+      "sources": [
+        "v2"
+      ],
+      "title": "Если бы",
+      "artists": "Баста, GUF",
+      "durationMs": 325564,
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
+      "id": "53527107",
+      "status": "verified",
+      "sources": [
+        "v2"
+      ],
+      "title": "Слабость",
+      "artists": "katanacss",
+      "durationMs": 145842,
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
+      "id": "103951369",
+      "status": "verified",
+      "sources": [
+        "v2"
+      ],
+      "title": "Happy Birthday",
+      "artists": "Эсчевский, 4atty aka Tilla, Ksa",
+      "durationMs": 234318,
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
       "id": "135431985",
       "status": "verified",
-      "sources": ["v2"],
+      "sources": [
+        "v2"
+      ],
       "title": "PROJECTS",
       "artists": "unki",
       "durationMs": 180000,
@@ -14,16 +76,18 @@
       }
     },
     {
-      "id": "37684830",
+      "id": "148628495",
       "status": "verified",
-      "sources": ["v2"],
-      "title": "Не рассказывай отцу",
-      "artists": "H1GH",
-      "durationMs": 180000,
+      "sources": [
+        "legacy"
+      ],
+      "title": "Больше нет тепла на двоих",
+      "artists": "kavabanga Depo kolibri",
+      "durationMs": 280085,
       "provenance": {
         "basis": "artist_permission",
         "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
-        "verifiedAt": "2026-12-13"
+        "verifiedAt": "2026-12-18"
       }
     },
     {
@@ -16952,13 +17016,6 @@
     },
     {
       "id": "148610616",
-      "status": "pending_review",
-      "sources": [
-        "legacy"
-      ]
-    },
-    {
-      "id": "148628495",
       "status": "pending_review",
       "sources": [
         "legacy"

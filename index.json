@@ -3,17 +3,17 @@
   "schemaVersion": 1,
   "version": "0.1.0",
   "counts": {
-    "unique": 2874,
+    "unique": 2873,
     "overlap": 287,
     "local_synthetic": 319,
-    "yandex_candidates": 2555,
-    "unverified": 2874
+    "yandex_candidates": 2554,
+    "unverified": 2873
   },
   "sources": [
     {
       "key": "legacy",
       "repository": "https://github.com/Hazzz895/FckCensorData",
-      "count": 1516
+      "count": 1515
     },
     {
       "key": "v2",
@@ -19328,14 +19328,6 @@
     },
     {
       "id": "148610616",
-      "kind": "yandex_candidate",
-      "status": "pending_review",
-      "sources": [
-        "legacy"
-      ]
-    },
-    {
-      "id": "148628495",
       "kind": "yandex_candidate",
       "status": "pending_review",
       "sources": [

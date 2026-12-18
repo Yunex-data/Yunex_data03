@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "0.1.0",
-  "count": 2,
+  "count": 6,
   "tracks": [
     {
       "id": "37684830",
@@ -17,6 +17,45 @@
       }
     },
     {
+      "id": "48591481",
+      "title": "Если бы",
+      "artists": "Баста, GUF",
+      "durationMs": 325564,
+      "status": "verified",
+      "url": "https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/tracks/48591481",
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
+      "id": "53527107",
+      "title": "Слабость",
+      "artists": "katanacss",
+      "durationMs": 145842,
+      "status": "verified",
+      "url": "https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/tracks/53527107",
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
+      "id": "103951369",
+      "title": "Happy Birthday",
+      "artists": "Эсчевский, 4atty aka Tilla, Ksa",
+      "durationMs": 234318,
+      "status": "verified",
+      "url": "https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/tracks/103951369",
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
       "id": "135431985",
       "title": "PROJECTS",
       "artists": "unki",
@@ -27,6 +66,19 @@
         "basis": "artist_permission",
         "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
         "verifiedAt": "2026-12-13"
+      }
+    },
+    {
+      "id": "148628495",
+      "title": "Больше нет тепла на двоих",
+      "artists": "kavabanga Depo kolibri",
+      "durationMs": 280085,
+      "status": "verified",
+      "url": "https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/tracks/148628495",
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
       }
     }
   ]
