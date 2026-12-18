@@ -91,6 +91,21 @@
       }
     },
     {
+      "id": "600000001000329",
+      "status": "verified",
+      "sources": [
+        "v2"
+      ],
+      "title": "Девочка",
+      "artists": "Kavabanga & Depo & Kolibri",
+      "durationMs": 271099,
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
       "id": "22436",
       "status": "pending_review",
       "sources": [

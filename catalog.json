@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "0.1.0",
-  "count": 6,
+  "count": 7,
   "tracks": [
     {
       "id": "37684830",
@@ -75,6 +75,19 @@
       "durationMs": 280085,
       "status": "verified",
       "url": "https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/tracks/148628495",
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
+      "id": "600000001000329",
+      "title": "Девочка",
+      "artists": "Kavabanga & Depo & Kolibri",
+      "durationMs": 271099,
+      "status": "verified",
+      "url": "https://raw.githubusercontent.com/Yunex-data/Yunex_data03/refs/heads/main/tracks/600000001000329",
       "provenance": {
         "basis": "artist_permission",
         "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
