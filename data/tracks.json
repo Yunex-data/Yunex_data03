@@ -106,6 +106,21 @@
       }
     },
     {
+      "id": "33854582",
+      "status": "verified",
+      "sources": [
+        "v2"
+      ],
+      "title": "Квантовый скачок",
+      "artists": "Гарри Топор, Тони Раут",
+      "durationMs": 210051,
+      "provenance": {
+        "basis": "artist_permission",
+        "evidenceUrl": "https://github.com/Yunex-data/Yunex_data03",
+        "verifiedAt": "2026-12-18"
+      }
+    },
+    {
       "id": "22436",
       "status": "pending_review",
       "sources": [
